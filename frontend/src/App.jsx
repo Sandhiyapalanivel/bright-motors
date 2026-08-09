@@ -25,7 +25,7 @@ function App() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/inventory")
+      .get("https://bright-motors.onrender.com/api/inventory")
       .then((response) => {
         setInventory(response.data);
         setLoading(false);
